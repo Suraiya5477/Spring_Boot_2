@@ -6,13 +6,15 @@
 
 <bean id="alien" class="com.example.firstproject.Alien">
     
-    <property name="laptop" ref="laptop"/>
+    <property name="com" ref="laptop"/>
+    <property name="desktop" ref="desktop"/>
 
 
-    <constructor-arg value="1000"></constructor-arg>
-</bean>
+  </bean>
 
 <bean id="laptop" class="com.example.firstproject.Laptop"/>
+
+<bean id="desktop" class="com.example.firstproject.Desktop"/>
 
 
 

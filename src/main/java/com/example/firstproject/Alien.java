@@ -6,27 +6,52 @@ import org.springframework.stereotype.Component;
 public class Alien
 {
     private int age;
-    private Laptop laptop;
+    private Computer com;
+    private Desktop desktop;
+    
+
+
+
+
+    public Desktop getDesktop() {
+        return desktop;
+    }
+
+
+
+
+
+    public void setDesktop(Desktop desktop) {
+        this.desktop = desktop;
+    }
+
+
+
+
+
+    public Computer getCom() {
+        return com;
+    }
+
+
+
+
+
+    public void setCom(Computer com) {
+        this.com = com;
+    }
+
+
+
+
 
     public Alien() {
         System.out.println("Alien Object Created..");
     }
 
-    
-
-    public Alien(int age) {
-        this.age = age;
-    }
 
 
 
-    public Laptop getLaptop() {
-        return laptop;
-    }
-
-    public void setLaptop(Laptop laptop) {
-        this.laptop = laptop;
-    }
 
     public int getAge() {
         return age;
@@ -40,6 +65,7 @@ public class Alien
     {
         System.out.println("I'm Coding..");
 
-        laptop.compile();
+        com.compile();
+        desktop.compile();
     }
 }
