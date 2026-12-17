@@ -8,8 +8,17 @@ public class Alien
     private int age;
     private Laptop laptop;
 
+    public Alien() {
+        System.out.println("Alien Object Created..");
+    }
 
     
+
+    public Alien(int age) {
+        this.age = age;
+    }
+
+
 
     public Laptop getLaptop() {
         return laptop;
@@ -25,10 +34,6 @@ public class Alien
 
     public void setAge(int age) {
         this.age = age;
-    }
-
-    public Alien() {
-        System.out.println("Alien Object Created..");
     }
 
     public void code()
