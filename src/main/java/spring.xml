@@ -4,7 +4,13 @@
        xsi:schemaLocation="http://www.springframework.org/schema/beans
        https://www.springframework.org/schema/beans/spring-beans.xsd">
 
-        <bean id="alien" class="com.example.firstproject.Alien" />
+<bean id="alien" class="com.example.firstproject.Alien">
+    <property name="age" value="10"/>
+    <property name="laptop" ref="laptop"/>
+</bean>
 
-        
+<bean id="laptop" class="com.example.firstproject.Laptop"/>
+
+
+
 </beans>
