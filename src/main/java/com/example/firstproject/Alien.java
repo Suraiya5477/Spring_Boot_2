@@ -1,11 +1,13 @@
 package com.example.firstproject;
 
-public class Alien {
-    private Laptop laptop;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Component;
 
-    public void setLaptop(Laptop laptop) {
-        this.laptop = laptop;
-    }
+@Component
+public class Alien {
+
+    @Autowired
+    private Laptop laptop;
 
     public void code() {
         laptop.compile();
