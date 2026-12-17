@@ -1,16 +1,26 @@
 package com.example.firstproject;
 
-import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Component;
 
 @Component
-public class Alien {
+public class Alien
+{
+    private int age = 1000;
 
-    @Autowired
-    private Laptop laptop;
+    public int getAge() {
+        return age;
+    }
 
-    public void code() {
-        laptop.compile();
-        System.out.println("Coding...");
+    public void setAge(int age) {
+        this.age = age;
+    }
+
+    public Alien() {
+        System.out.println("Alien Object Created..");
+    }
+
+    public void code()
+    {
+        System.out.println("I'm Coding..");
     }
 }
